@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .calculator {
+      width: 300px;
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .display {
+      width: 100%;
+      height: 50px;
+      background-color: #282828;
+      color: white;
+      text-align: right;
+      line-height: 50px;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .buttons button {
+      padding: 20px;
+      background-color: #000000;
+      color: white;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .buttons button:hover {
+      background-color: #000000;
+    }
+
+    .buttons button:active {
+      background-color: #ff5499;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="calculator">
+    <div class="display" id="display">0</div>
+    <div class="buttons">
+      <button onclick="addToDisplay('1')">1</button>
+      <button onclick="addToDisplay('2')">2</button>
+      <button onclick="addToDisplay('3')">3</button>
+      <button onclick="addToDisplay('4')">4</button>
+
+      <button onclick="addToDisplay('5')">5</button>
+      <button onclick="addToDisplay('6')">6</button>
+      <button onclick="addToDisplay('7')">7</button>
+      <button onclick="addToDisplay('8')">8</button>
+
+      <button onclick="addToDisplay('9')">9</button>
+      <button onclick="addToDisplay('0')">0</button>
+      <button onclick="addToDisplay('X')">X</button>
+      <button onclick="addToDisplay('+')">+</button>
+
+      <button onclick="clearDisplay()">Clear</button>
+      <button onclick="submitMessage()">=</button>
+    </div>
+  </div>
+
+  <script>
+    function addToDisplay(value) {
+      var display = document.getElementById('display');
+      if (display.innerText === '0') {
+        display.innerText = value;
+      } else {
+        display.innerText += value;
+      }
+    }
+
+    function clearDisplay() {
+      document.getElementById('display').innerText = '0';
+    }
+
+    function submitMessage() {
+      var display = document.getElementById('display');
+      if (display.innerText === '143') {
+        alert("Aww, that's so sweet! ❤️");
+      } else {
+        alert("I miss you! 😄");
+      }
+    }
+  </script>
+
+</body>
+</html>
+
+
+ 
+
+
+
